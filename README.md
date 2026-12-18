@@ -17,8 +17,7 @@
 Требования:
 - Windows 10/11;
 - Docker Desktop с WSL2 backend;
-- Python 3.11+;
-- Git.
+- Python 3.11+.
 
 Скопируйте конфигурацию:
 
