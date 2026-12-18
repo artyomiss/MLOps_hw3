@@ -26,7 +26,7 @@
 Copy-Item .env.example .env
 ```
 
-В `.env` укажите `LLM_API_KEY`. Не добавляйте настоящий ключ в Git.
+В `.env` укажите `LLM_API_KEY`.
 
 Для локальных команд в `.env` используйте:
 
