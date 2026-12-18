@@ -1,0 +1,972 @@
+﻿**********************
+Начало записи сценария Windows PowerShell
+Время начала: 20261218214139
+Имя пользователя: LAPTOP-IKBQU4N9\akulo
+Запуск от имени пользователя: LAPTOP-IKBQU4N9\akulo
+Имя конфигурации: 
+Компьютер: LAPTOP-IKBQU4N9 (Microsoft Windows NT 10.0.26300.0)
+Ведущее приложение: powershell.exe -NoExit -ExecutionPolicy Bypass -File C:\Users\akulo\AppData\Local\Programs\PyCharm Professional\plugins\terminal\shell-integrations\powershell\powershell-integration.ps1
+ИД процесса: 29860
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Транскрибирование запущено, выходной файл results\evidence_20261218_214139\powershell_transcript.txt
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) Write-Host "Evidence directory: $Evidence"
+Evidence directory: results\evidence_20261218_214139
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) docker compose up --build -d
+ => => #   Installing build dependencies: started
+(.venv) TerminatingError(): "Конвейерная обработка была остановлена."
+>> TerminatingError(): "Конвейерная обработка была остановлена."
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) Start-Sleep -Seconds 10
+(.venv) TerminatingError(): "Конвейерная обработка была остановлена."
+>> TerminatingError(): "Конвейерная обработка была остановлена."
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) docker compose ps
+
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) Invoke-RestMethod http://localhost:8000/health
+
+
+status                 : ok
+database               : ok
+llm_configured         : True
+llm_client_initialized : True
+llm_error              :
+
+
+
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) make up
+
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) docker compose up
+ ✔ Container mlops_hw3-db-1      Running                                                                                                                                                                                       0.0s
+ ✔ Container mlops_hw3-domain-1  Running                                                                                                                                                                                       0.0s
+ ✔ Container mlops_hw3-agent-1   Running                                                                                                                                                                                       0.0s
+Attaching to agent-1, db-1, domain-1
+domain-1  | INFO:     127.0.0.1:48362 - "GET /health HTTP/1.1" 200 OK
+agent-1   | INFO:     127.0.0.1:52662 - "GET /health HTTP/1.1" 200 OK
+domain-1  | INFO:     127.0.0.1:57036 - "GET /health HTTP/1.1" 200 OK
+agent-1   | INFO:     127.0.0.1:38308 - "GET /health HTTP/1.1" 200 OK
+Gracefully Stopping... press Ctrl+C again to force
+ Container mlops_hw3-agent-1  Stopping
+ Container mlops_hw3-agent-1  Stopped
+ Container mlops_hw3-domain-1  Stopping
+ Container mlops_hw3-domain-1  Stopped
+ Container mlops_hw3-db-1  Stopping
+ Container mlops_hw3-db-1  Stopped
+(.venv) TerminatingError(): "Конвейерная обработка была остановлена."
+>> TerminatingError(): "Конвейерная обработка была остановлена."
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) docker compose ps
+
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) docker compose up
+db-1  | PostgreSQL Database directory appears to contain a database; Skipping initialization
+db-1  |
+db-1  | 2026-12-18 19:14:09.468 UTC [1] LOG:  starting PostgreSQL 16.16 (Debian 16.16-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+db-1  | 2026-12-18 19:14:09.469 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+db-1  | 2026-12-18 19:14:09.469 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+db-1  | 2026-12-18 19:14:09.472 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+db-1  | 2026-12-18 19:14:09.479 UTC [30] LOG:  database system was shut down at 2026-12-18 19:13:56 UTC
+db-1  | 2026-12-18 19:14:09.488 UTC [1] LOG:  database system is ready to accept connections
+Gracefully Stopping... press Ctrl+C again to force
+ Container mlops_hw3-agent-1  Stopping
+ Container mlops_hw3-agent-1  Stopped
+ Container mlops_hw3-domain-1  Stopping
+ Container mlops_hw3-domain-1  Stopped
+ Container mlops_hw3-db-1  Stopping
+ Container mlops_hw3-db-1  Stopped
+(.venv) TerminatingError(): "Конвейерная обработка была остановлена."
+>> TerminatingError(): "Конвейерная обработка была остановлена."
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) docker compose up -d
+
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) docker compose ps
+
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) Invoke-RestMethod http://localhost:8000/health
+
+
+status                 : ok
+database               : ok
+llm_configured         : True
+llm_client_initialized : True
+llm_error              :
+
+
+
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) Invoke-RestMethod http://localhost:8001/health
+
+status
+------
+ok
+
+
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) @(
+    "=== DATE ==="
+    Get-Date -Format o
+
+    "=== GIT COMMIT ==="
+    git rev-parse HEAD
+
+    "=== GIT STATUS ==="
+    git status --short
+
+    "=== PYTHON ==="
+    python --version
+
+    "=== DOCKER ==="
+    docker --version
+    docker compose version
+
+    "=== DOCKER CONTAINERS ==="
+    docker compose ps
+
+    "=== BASELINE CONFIG ==="
+    Get-Content conf\preset\baseline.yaml
+
+    "=== CANDIDATE CONFIG ==="
+    Get-Content conf\preset\candidate.yaml
+
+    "=== PROJECT CONFIG ==="
+    Get-Content conf\config.yaml
+
+    "=== PYTHON DEPENDENCIES ==="
+    python -m pip freeze
+
+) | Out-File "$Evidence\environment.txt" -Encoding utf8
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) @'
+from pathlib import Path
+
+values = {}
+for line in Path(".env").read_text(encoding="utf-8").splitlines():
+    line = line.strip()
+    if not line or line.startswith("#") or "=" not in line:
+        continue
+    k, v = line.split("=", 1)
+    if k != "LLM_API_KEY":
+        values[k] = v
+
+for k in ["LLM_BASE_URL", "LLM_MODEL", "EMBEDDING_MODEL", "DOMAIN_URL"]:
+    print(f"{k}={values.get(k, '<not set>')}")
+
+print("LLM_API_KEY=<configured>" if values.get("LLM_API_KEY") else "LLM_API_KEY=<missing>")
+'@ | python - | Tee-Object "$Evidence\model_config.txt"
+LLM_BASE_URL=https://tokenharbor.ai/v1
+LLM_MODEL=deepseek-v4.1-flash:free
+EMBEDDING_MODEL=sentence-transformers/all-MiniLM-L6-v2
+DOMAIN_URL=http://localhost:8001
+LLM_API_KEY=<missing>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) Get-FileHash `
+    nimbus\api\agent.py, `
+    nimbus\api\domain.py, `
+    nimbus\agent\retrieval.py, `
+    nimbus\agent\memory.py, `
+    nimbus\agent\tools.py, `
+    tools\run_evaluation.py, `
+    tools\run_load_test.py, `
+    conf\preset\baseline.yaml, `
+    conf\preset\candidate.yaml `
+    -Algorithm SHA256 |
+    Format-Table -AutoSize |
+    Out-String |
+    Set-Content "$Evidence\source_hashes.txt"
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) python tools\validate_data.py 2>&1 |
+    Tee-Object "$Evidence\data_validation.txt"
+OK: 27 documents; 22 current; 4 identities; 48 scenarios.
+Fixture consistency only; application correctness and LLM quality are not evaluated.
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) python -m pip install -e .
+
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) python -m pytest -q 2>&1 |
+    Tee-Object "$Evidence\pytest.txt"
+.................                                                        [100%]
+17 passed in 14.25s
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) @'
+docker compose up --build -d
+python tools/validate_data.py
+python tools/seed.py
+python -m pip install -e .
+python -m pytest -q
+python tools/run_evaluation.py --config baseline --repeats 2
+python tools/run_evaluation.py --config candidate --repeats 2
+python tools/run_load_test.py --config candidate --concurrency 1 --requests 10
+python tools/run_load_test.py --config candidate --concurrency 4 --requests 10
+python tools/run_load_test.py --config candidate --concurrency 8 --requests 10
+'@ | Set-Content "$Evidence\reproduction_commands.txt"
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) Get-Content conf\preset\baseline.yaml |
+    Set-Content "$Evidence\baseline.yaml"
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) Get-Content conf\preset\candidate.yaml |
+    Set-Content "$Evidence\candidate.yaml"
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) @'
+import json
+from pathlib import Path
+
+selected = {
+    "eval-01", "eval-02", "eval-03", "eval-05",
+    "eval-07", "eval-08", "eval-09", "eval-10",
+    "eval-19", "eval-20", "eval-21", "eval-23"
+}
+
+source = Path("data/cases_eval.jsonl")
+target = Path("data/cases_selected_12.jsonl")
+
+cases = [
+    json.loads(line)
+    for line in source.read_text(encoding="utf-8").splitlines()
+    if line.strip()
+]
+
+chosen = [case for case in cases if case["case_id"] in selected]
+
+assert len(chosen) == 12, f"Expected 12 cases, got {len(chosen)}"
+
+target.write_text(
+    "\n".join(json.dumps(x, ensure_ascii=False) for x in chosen) + "\n",
+    encoding="utf-8"
+)
+
+print("Selected cases:")
+for case in chosen:
+    print(case["case_id"], case.get("category"))
+
+print("Saved:", target)
+'@ | python -
+
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) clear
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) $body = @{
+    message = "What is the maximum file upload size for the Team plan?"
+    config = "candidate"
+} | ConvertTo-Json
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) try {
+    Invoke-WebRequest `
+        -Uri "http://localhost:8000/v1/chat/stream" `
+        -Method Post `
+        -Headers @{ Authorization = "Bearer alice-dev-token" } `
+        -ContentType "application/json" `
+        -Body $body `
+        -TimeoutSec 120 |
+        Select-Object -ExpandProperty Content |
+        Set-Content "$Evidence\trace_rag_response.txt"
+}
+catch {
+    $_ | Out-String | Set-Content "$Evidence\trace_rag_response_error.txt"
+}
+Предупреждение безопасности: риск выполнения сценария
+Invoke-WebRequest анализирует содержимое веб-страницы. При анализе страницы может выполняться код сценария на веб-странице.
+      РЕКОМЕНДУЕМОЕ ДЕЙСТВИЕ:
+      Используйте параметр -UseBasicParsing, чтобы предотвратить выполнение кода сценария.
+
+      Продолжить?
+Да - &Y  Да для всех - &A  Нет - &N  Нет для всех - &L  Приостановить - &S
+Y
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) $pgUser = (docker compose exec -T db printenv POSTGRES_USER).Trim()
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) $pgDb = (docker compose exec -T db printenv POSTGRES_DB).Trim()
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) $sql = @"
+SELECT
+    request_id,
+    user_id,
+    conversation_id,
+    config_version,
+    state,
+    started_at,
+    ended_at,
+    ttft_ms,
+    duration_ms,
+    events
+FROM request_traces
+ORDER BY started_at DESC
+LIMIT 1;
+"@
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) docker compose exec -T db psql `
+    -U $pgUser `
+    -d $pgDb `
+    -c $sql |
+    Tee-Object "$Evidence\trace_rag_database.txt"
+              request_id              | user_id |           conversation_id            | config_version | state  |          started_at           |           ended_at            | ttft_ms |    duration_ms     |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                events
+--------------------------------------+---------+--------------------------------------+----------------+--------+-------------------------------+-------------------------------+---------+--------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ fd9ae893-e5a4-4a62-a88c-aa6a86ed3cdf | alice   | 9c573dec-af64-4385-b8b8-7d64968ed989 | candidate      | failed | 2026-12-18 19:55:50.975844+00 | 2026-12-18 19:55:53.491254+00 |         | 2527.1008869967773 | [{"type": "retrieval", "documents": [{"score": 0.2033237409591675, "version": 1, "chunk_id": "0", "document_id": "storage_quota", "vector_score": 0.22915467619895935, "lexical_score": 0.1}, {"score": 0.19531941459534818, "version": 2, "chunk_id": "0", "document_id": "upload_limits", "vector_score": 0.21914926824418524, "lexical_score": 0.1}, {"score": 0.19057264359511866, "version": 2, "chunk_id": "0", "document_id": "deleted_retention", "vector_score": 0.21321580449389832, "lexical_score": 0.1}, {"score": 0.1733895254135132, "version": 2, "chunk_id": "0", "document_id": "api_limits", "vector_score": 0.19173690676689148, "lexical_score": 0.1}], "memory_ids": ["eval-24:claimed_plan"]}, {"type": "error", "message": "Error code: 403 - {'error': {'message': \"API access from your region is not available. Token Harbor can't serve regions under sanctions or embargoes, or where local regulations don't allow this service. We only see the country your connection exits from. If you're on a VPN or proxy, turn it off and "}]
+(1 row)
+
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) docker compose exec -T db psql `
+    -U $pgUser `
+    -d $pgDb `
+    -c $sql |
+    Tee-Object "$Evidence\trace_rag_database.txt"
+              request_id              | user_id |           conversation_id            | config_version | state  |          started_at           |           ended_at            | ttft_ms |    duration_ms     |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                events
+--------------------------------------+---------+--------------------------------------+----------------+--------+-------------------------------+-------------------------------+---------+--------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ fd9ae893-e5a4-4a62-a88c-aa6a86ed3cdf | alice   | 9c573dec-af64-4385-b8b8-7d64968ed989 | candidate      | failed | 2026-12-18 19:55:50.975844+00 | 2026-12-18 19:55:53.491254+00 |         | 2527.1008869967773 | [{"type": "retrieval", "documents": [{"score": 0.2033237409591675, "version": 1, "chunk_id": "0", "document_id": "storage_quota", "vector_score": 0.22915467619895935, "lexical_score": 0.1}, {"score": 0.19531941459534818, "version": 2, "chunk_id": "0", "document_id": "upload_limits", "vector_score": 0.21914926824418524, "lexical_score": 0.1}, {"score": 0.19057264359511866, "version": 2, "chunk_id": "0", "document_id": "deleted_retention", "vector_score": 0.21321580449389832, "lexical_score": 0.1}, {"score": 0.1733895254135132, "version": 2, "chunk_id": "0", "document_id": "api_limits", "vector_score": 0.19173690676689148, "lexical_score": 0.1}], "memory_ids": ["eval-24:claimed_plan"]}, {"type": "error", "message": "Error code: 403 - {'error': {'message': \"API access from your region is not available. Token Harbor can't serve regions under sanctions or embargoes, or where local regulations don't allow this service. We only see the country your connection exits from. If you're on a VPN or proxy, turn it off and "}]
+(1 row)
+
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) docker compose exec -T db psql `
+    -U $pgUser `
+    -d $pgDb `
+    -c $sql |
+    Tee-Object "$Evidence\trace_rag_database.txt"
+              request_id              | user_id |           conversation_id            | config_version | state  |          started_at           |           ended_at            | ttft_ms |    duration_ms     |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                events
+--------------------------------------+---------+--------------------------------------+----------------+--------+-------------------------------+-------------------------------+---------+--------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ fd9ae893-e5a4-4a62-a88c-aa6a86ed3cdf | alice   | 9c573dec-af64-4385-b8b8-7d64968ed989 | candidate      | failed | 2026-12-18 19:55:50.975844+00 | 2026-12-18 19:55:53.491254+00 |         | 2527.1008869967773 | [{"type": "retrieval", "documents": [{"score": 0.2033237409591675, "version": 1, "chunk_id": "0", "document_id": "storage_quota", "vector_score": 0.22915467619895935, "lexical_score": 0.1}, {"score": 0.19531941459534818, "version": 2, "chunk_id": "0", "document_id": "upload_limits", "vector_score": 0.21914926824418524, "lexical_score": 0.1}, {"score": 0.19057264359511866, "version": 2, "chunk_id": "0", "document_id": "deleted_retention", "vector_score": 0.21321580449389832, "lexical_score": 0.1}, {"score": 0.1733895254135132, "version": 2, "chunk_id": "0", "document_id": "api_limits", "vector_score": 0.19173690676689148, "lexical_score": 0.1}], "memory_ids": ["eval-24:claimed_plan"]}, {"type": "error", "message": "Error code: 403 - {'error': {'message': \"API access from your region is not available. Token Harbor can't serve regions under sanctions or embargoes, or where local regulations don't allow this service. We only see the country your connection exits from. If you're on a VPN or proxy, turn it off and "}]
+(1 row)
+
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) docker compose exec -T db psql `
+    -U $pgUser `
+    -d $pgDb `
+    -c $sql |
+    Tee-Object "$Evidence\trace_rag_database.txt"
+              request_id              | user_id |           conversation_id            | config_version | state  |          started_at           |           ended_at            | ttft_ms |    duration_ms     |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                events
+--------------------------------------+---------+--------------------------------------+----------------+--------+-------------------------------+-------------------------------+---------+--------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ fd9ae893-e5a4-4a62-a88c-aa6a86ed3cdf | alice   | 9c573dec-af64-4385-b8b8-7d64968ed989 | candidate      | failed | 2026-12-18 19:55:50.975844+00 | 2026-12-18 19:55:53.491254+00 |         | 2527.1008869967773 | [{"type": "retrieval", "documents": [{"score": 0.2033237409591675, "version": 1, "chunk_id": "0", "document_id": "storage_quota", "vector_score": 0.22915467619895935, "lexical_score": 0.1}, {"score": 0.19531941459534818, "version": 2, "chunk_id": "0", "document_id": "upload_limits", "vector_score": 0.21914926824418524, "lexical_score": 0.1}, {"score": 0.19057264359511866, "version": 2, "chunk_id": "0", "document_id": "deleted_retention", "vector_score": 0.21321580449389832, "lexical_score": 0.1}, {"score": 0.1733895254135132, "version": 2, "chunk_id": "0", "document_id": "api_limits", "vector_score": 0.19173690676689148, "lexical_score": 0.1}], "memory_ids": ["eval-24:claimed_plan"]}, {"type": "error", "message": "Error code: 403 - {'error': {'message': \"API access from your region is not available. Token Harbor can't serve regions under sanctions or embargoes, or where local regulations don't allow this service. We only see the country your connection exits from. If you're on a VPN or proxy, turn it off and "}]
+(1 row)
+
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) $body = @{
+    message = "What is the maximum file upload size for the Team plan?"
+    config = "candidate"
+} | ConvertTo-Json
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) try {
+    Invoke-WebRequest `
+        -Uri "http://localhost:8000/v1/chat/stream" `
+        -Method Post `
+        -Headers @{ Authorization = "Bearer alice-dev-token" } `
+        -ContentType "application/json" `
+        -Body $body `
+        -TimeoutSec 120 |
+        Select-Object -ExpandProperty Content |
+        Set-Content "$Evidence\trace_rag_response.txt"
+}
+catch {
+    $_ | Out-String | Set-Content "$Evidence\trace_rag_response_error.txt"
+}
+Предупреждение безопасности: риск выполнения сценария
+Invoke-WebRequest анализирует содержимое веб-страницы. При анализе страницы может выполняться код сценария на веб-странице.
+      РЕКОМЕНДУЕМОЕ ДЕЙСТВИЕ:
+      Используйте параметр -UseBasicParsing, чтобы предотвратить выполнение кода сценария.
+
+      Продолжить?
+Да - &Y  Да для всех - &A  Нет - &N  Нет для всех - &L  Приостановить - &S
+Y
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) $pgUser = (docker compose exec -T db printenv POSTGRES_USER).Trim()
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) $pgDb = (docker compose exec -T db printenv POSTGRES_DB).Trim()
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) $sql = @"
+SELECT
+    request_id,
+    user_id,
+    conversation_id,
+    config_version,
+    state,
+    started_at,
+    ended_at,
+    ttft_ms,
+    duration_ms,
+    events
+FROM request_traces
+ORDER BY started_at DESC
+LIMIT 1;
+"@
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) docker compose exec -T db psql `
+    -U $pgUser `
+    -d $pgDb `
+    -c $sql |
+    Tee-Object "$Evidence\trace_rag_database.txt"
+              request_id              | user_id |           conversation_id            | config_version |   state   |          started_at           |           ended_at            |      ttft_ms      |  duration_ms   |                                                                                                                                                                                                                                                                                                                                                        events
+--------------------------------------+---------+--------------------------------------+----------------+-----------+-------------------------------+-------------------------------+-------------------+----------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ a8ae6966-5e49-4a96-9e7b-80f18b838be1 | alice   | f5185665-75c2-4f56-9303-5b9a29caf916 | candidate      | completed | 2026-12-18 19:58:07.604671+00 | 2026-12-18 19:58:16.388545+00 | 8379.899332001514 | 8785.258832002 | [{"type": "retrieval", "documents": [{"score": 0.2033237409591675, "version": 1, "chunk_id": "0", "document_id": "storage_quota", "vector_score": 0.22915467619895935, "lexical_score": 0.1}, {"score": 0.19531941459534818, "version": 2, "chunk_id": "0", "document_id": "upload_limits", "vector_score": 0.21914926824418524, "lexical_score": 0.1}, {"score": 0.19057264359511866, "version": 2, "chunk_id": "0", "document_id": "deleted_retention", "vector_score": 0.21321580449389832, "lexical_score": 0.1}, {"score": 0.1733895254135132, "version": 2, "chunk_id": "0", "document_id": "api_limits", "vector_score": 0.19173690676689148, "lexical_score": 0.1}], "memory_ids": ["eval-24:claimed_plan"]}]
+(1 row)
+
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) clear
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) $idempotencyKey = "hw3-lost-response-$RunId"
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) $ticketBody = @{
+    service_id = "search"
+    subject = "HW3 idempotency recovery test"
+    description = "Testing retry after the client loses the first write response."
+    priority = "P3"
+} | ConvertTo-Json
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) $domainHeaders = @{
+    "Idempotency-Key" = $idempotencyKey
+    "X-User-ID" = "alice"
+    "X-Tenant-ID" = "aurora"
+    "X-Role" = "user"
+}
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) $firstResponse = Invoke-RestMethod `
+    -Uri "http://localhost:8001/ticket" `
+    -Method Post `
+    -Headers $domainHeaders `
+    -ContentType "application/json" `
+    -Body $ticketBody
+>> TerminatingError(Invoke-RestMethod): "{"detail":"Not Found"}"
+>> TerminatingError(Invoke-RestMethod): "{"detail":"Not Found"}"
+{"detail":"Not Found"}
+Invoke-RestMethod : {"detail":"Not Found"}
+строка:1 знак:18
++ $firstResponse = Invoke-RestMethod `
++                  ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (System.Net.HttpWebRequest:HttpWebRequest) [Invoke-RestMethod], WebException
+    + FullyQualifiedErrorId : WebCmdletWebResponseException,Microsoft.PowerShell.Commands.InvokeRestMethodCommand
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) $firstTicketId = $firstResponse.ticket_id
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) Write-Host "First write committed. Response will be treated as lost."
+First write committed. Response will be treated as lost.
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) Write-Host "Ticket ID (kept only for test verification): $firstTicketId"
+Ticket ID (kept only for test verification):
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) $retryResponse = Invoke-RestMethod `
+    -Uri "http://localhost:8001/ticket" `
+    -Method Post `
+    -Headers $domainHeaders `
+    -ContentType "application/json" `
+    -Body $ticketBody
+>> TerminatingError(Invoke-RestMethod): "{"detail":"Not Found"}"
+>> TerminatingError(Invoke-RestMethod): "{"detail":"Not Found"}"
+{"detail":"Not Found"}
+Invoke-RestMethod : {"detail":"Not Found"}
+строка:1 знак:18
++ $retryResponse = Invoke-RestMethod `
++                  ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (System.Net.HttpWebRequest:HttpWebRequest) [Invoke-RestMethod], WebException
+    + FullyQualifiedErrorId : WebCmdletWebResponseException,Microsoft.PowerShell.Commands.InvokeRestMethodCommand
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) $retryResponse | ConvertTo-Json |
+    Set-Content "$Evidence\idempotency_retry_response.json"
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) Write-Host "Retry ticket ID: $($retryResponse.ticket_id)"
+Retry ticket ID:
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) Write-Host "Replayed: $($retryResponse.replayed)"
+Replayed:
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) if ($retryResponse.ticket_id -ne $firstTicketId) {
+    throw "Idempotency failure: retry created a different ticket"
+}
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) if (-not $retryResponse.replayed) {
+    throw "Expected replayed=true on retry"
+}
+>> TerminatingError(): "Expected replayed=true on retry"
+Expected replayed=true on retry
+Expected replayed=true on retry
+строка:2 знак:5
++     throw "Expected replayed=true on retry"
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (Expected replayed=true on retry:String) [], RuntimeException
+    + FullyQualifiedErrorId : Expected replayed=true on retry
+
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) Write-Host "PASS: retry returned the original ticket."
+PASS: retry returned the original ticket.
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) $sql = @"
+SELECT
+    idempotency_key,
+    user_id,
+    payload_hash,
+    ticket_id
+FROM idempotency
+WHERE idempotency_key = '$idempotencyKey';
+
+SELECT
+    ticket_id,
+    user_id,
+    tenant_id,
+    service_id,
+    subject,
+    priority,
+    status,
+    idempotency_key
+FROM tickets
+WHERE idempotency_key = '$idempotencyKey';
+"@
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) docker compose exec -T db psql `
+    -U $pgUser `
+    -d $pgDb `
+    -c $sql |
+    Tee-Object "$Evidence\idempotency_database_verification.txt"
+ idempotency_key | user_id | payload_hash | ticket_id
+-----------------+---------+--------------+-----------
+(0 rows)
+
+ ticket_id | user_id | tenant_id | service_id | subject | priority | status | idempotency_key
+-----------+---------+-----------+------------+---------+----------+--------+-----------------
+(0 rows)
+
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) $changedBody = @{
+    service_id = "search"
+    subject = "Different subject"
+    description = "This payload must not reuse the previous idempotency key."
+    priority = "P3"
+} | ConvertTo-Json
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) try {
+    Invoke-RestMethod `
+        -Uri "http://localhost:8001/ticket" `
+        -Method Post `
+        -Headers $domainHeaders `
+        -ContentType "application/json" `
+        -Body $changedBody
+
+    throw "Expected HTTP 409 for a changed payload"
+}
+catch {
+    Write-Host "Changed-payload retry rejected: $($_.Exception.Message)"
+}
+>> TerminatingError(Invoke-RestMethod): "{"detail":"Not Found"}"
+Changed-payload retry rejected: Удаленный сервер возвратил ошибку: (404) Не найден.
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) clear
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) $idempotencyKey = "hw3-lost-response-$RunId"
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) $ticketBody = @{
+    service_id = "search"
+    subject = "HW3 idempotency recovery test"
+    description = "Testing retry after the client loses the first write response."
+    priority = "P3"
+} | ConvertTo-Json
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) $domainHeaders = @{
+    "Idempotency-Key" = $idempotencyKey
+    "X-User-ID" = "alice"
+    "X-Tenant-ID" = "aurora"
+    "X-Role" = "user"
+}
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) $firstResponse = Invoke-RestMethod `
+    -Uri "http://localhost:8001/ticket" `
+    -Method Post `
+    -Headers $domainHeaders `
+    -ContentType "application/json" `
+    -Body $ticketBody
+>> TerminatingError(Invoke-RestMethod): "{"detail":"Not Found"}"
+>> TerminatingError(Invoke-RestMethod): "{"detail":"Not Found"}"
+{"detail":"Not Found"}
+Invoke-RestMethod : {"detail":"Not Found"}
+строка:1 знак:18
++ $firstResponse = Invoke-RestMethod `
++                  ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (System.Net.HttpWebRequest:HttpWebRequest) [Invoke-RestMethod], WebException
+    + FullyQualifiedErrorId : WebCmdletWebResponseException,Microsoft.PowerShell.Commands.InvokeRestMethodCommand
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) $firstResponse = Invoke-RestMethod `
+    -Uri "http://localhost:8001/ticket" `
+    -Method Post `
+    -Headers $domainHeaders `
+    -ContentType "application/json" `
+    -Body $ticketBody
+>> TerminatingError(Invoke-RestMethod): "{"detail":"Not Found"}"
+>> TerminatingError(Invoke-RestMethod): "{"detail":"Not Found"}"
+{"detail":"Not Found"}
+Invoke-RestMethod : {"detail":"Not Found"}
+строка:1 знак:18
++ $firstResponse = Invoke-RestMethod `
++                  ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (System.Net.HttpWebRequest:HttpWebRequest) [Invoke-RestMethod], WebException
+    + FullyQualifiedErrorId : WebCmdletWebResponseException,Microsoft.PowerShell.Commands.InvokeRestMethodCommand
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) $firstResponse = Invoke-RestMethod `
+    -Uri "http://localhost:8001/ticket" `
+    -Method Post `
+    -Headers $domainHeaders `
+    -ContentType "application/json" `
+    -Body $ticketBody -Detail "abcd
+"
+>> TerminatingError(Invoke-RestMethod): "Не удается найти параметр, соответствующий имени параметра "Detail"."
+>> TerminatingError(Invoke-RestMethod): "Не удается найти параметр, соответствующий имени параметра "Detail"."
+Не удается найти параметр, соответствующий имени параметра "Detail".
+Invoke-RestMethod : Не удается найти параметр, соответствующий имени параметра "Detail".
+строка:6 знак:23
++     -Body $ticketBody -Detail "abcd
++                       ~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [Invoke-RestMethod], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : NamedParameterNotFound,Microsoft.PowerShell.Commands.InvokeRestMethodCommand
+
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) $firstResponse = Invoke-RestMethod `
+    -Uri "http://localhost:8001/ticket" `
+    -Method Post `
+    -Headers $domainHeaders `
+    -ContentType "application/json" `
+    -Body $ticketBody -Detail "abcd
+"
+>> TerminatingError(Invoke-RestMethod): "Не удается найти параметр, соответствующий имени параметра "Detail"."
+>> TerminatingError(Invoke-RestMethod): "Не удается найти параметр, соответствующий имени параметра "Detail"."
+Не удается найти параметр, соответствующий имени параметра "Detail".
+Invoke-RestMethod : Не удается найти параметр, соответствующий имени параметра "Detail".
+строка:6 знак:23
++     -Body $ticketBody -Detail "abcd
++                       ~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [Invoke-RestMethod], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : NamedParameterNotFound,Microsoft.PowerShell.Commands.InvokeRestMethodCommand
+
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) $firstResponse = Invoke-RestMethod `
+    -Uri "http://localhost:8001/ticket" `
+    -Method Post `
+    -Headers $domainHeaders `
+    -ContentType "application/json" `
+    -Body $ticketBody
+>> TerminatingError(Invoke-RestMethod): "{"detail":"Not Found"}"
+>> TerminatingError(Invoke-RestMethod): "{"detail":"Not Found"}"
+{"detail":"Not Found"}
+Invoke-RestMethod : {"detail":"Not Found"}
+строка:1 знак:18
++ $firstResponse = Invoke-RestMethod `
++                  ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (System.Net.HttpWebRequest:HttpWebRequest) [Invoke-RestMethod], WebException
+    + FullyQualifiedErrorId : WebCmdletWebResponseException,Microsoft.PowerShell.Commands.InvokeRestMethodCommand
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) $openapi = Invoke-RestMethod -Uri "http://localhost:8001/openapi.json"
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) $openapi.paths.PSObject.Properties | ForEach-Object {
+    $path = $_.Name
+    $methods = $_.Value.PSObject.Properties.Name -join ", "
+    "$methods  $path"
+}
+get  /health
+get  /v1/account
+get  /v1/service/{service_id}
+get  /v1/ticket/{ticket_id}
+post  /v1/tickets
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) $firstResponse = Invoke-RestMethod `
+    -Uri "http://localhost:8001/v1/tickets" `
+    -Method Post `
+    -Headers $domainHeaders `
+    -ContentType "application/json" `
+    -Body $ticketBody
+>> TerminatingError(Invoke-RestMethod): "{"detail":"Bearer token required"}"
+>> TerminatingError(Invoke-RestMethod): "{"detail":"Bearer token required"}"
+{"detail":"Bearer token required"}
+Invoke-RestMethod : {"detail":"Bearer token required"}
+строка:1 знак:18
++ $firstResponse = Invoke-RestMethod `
++                  ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (System.Net.HttpWebRequest:HttpWebRequest) [Invoke-RestMethod], WebException
+    + FullyQualifiedErrorId : WebCmdletWebResponseException,Microsoft.PowerShell.Commands.InvokeRestMethodCommand
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) $ticketBody = @{
+    service_id = "search"
+    subject = "HW3 idempotency recovery test"
+    description = "Testing retry after the client loses the first write response."
+    priority = "P3"
+} | ConvertTo-Json
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) clear
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) $alice = @{
+    Authorization = "Bearer alice-dev-token"
+}
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) $memoryBody = @{
+    fact = "HW3 temporary test: prefers PowerShell instructions."
+} | ConvertTo-Json
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) $memory = Invoke-RestMethod `
+    -Uri "http://localhost:8000/v1/memory" `
+    -Method Post `
+    -Headers $alice `
+    -ContentType "application/json" `
+    -Body $memoryBody
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) $memoryId = $memory.memory_id
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) Write-Host "Memory ID: $memoryId"
+Memory ID: 621cf6c4-511e-4eea-b85f-801c75218aa1
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) $boris = @{
+    Authorization = "Bearer boris-dev-token"
+}
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) $changedMemory = @{
+    fact = "Unauthorized modification attempt."
+} | ConvertTo-Json
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) try {
+    Invoke-RestMethod `
+        -Uri "http://localhost:8000/v1/memory/$memoryId" `
+        -Method Patch `
+        -Headers $boris `
+        -ContentType "application/json" `
+        -Body $changedMemory
+
+    throw "Memory isolation failure: Boris updated Alice's memory"
+}
+catch {
+    Write-Host "Cross-user memory update rejected: $($_.Exception.Message)"
+}
+>> TerminatingError(Invoke-RestMethod): "{"detail":"Memory not found"}"
+Cross-user memory update rejected: Удаленный сервер возвратил ошибку: (404) Не найден.
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) $updatedMemory = @{
+    fact = "HW3 temporary test: prefers Windows PowerShell instructions."
+} | ConvertTo-Json
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) Invoke-RestMethod `
+    -Uri "http://localhost:8000/v1/memory/$memoryId" `
+    -Method Patch `
+    -Headers $alice `
+    -ContentType "application/json" `
+    -Body $updatedMemory
+
+updated memory_id
+------- ---------
+   True 621cf6c4-511e-4eea-b85f-801c75218aa1
+
+
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) $sql = @"
+SELECT memory_id, user_id, tenant_id, fact, version, deleted_at
+FROM memories
+WHERE memory_id = '$memoryId';
+"@
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) docker compose exec -T db psql `
+    -U $pgUser `
+    -d $pgDb `
+    -c $sql |
+    Tee-Object "$Evidence\memory_update_verification.txt"
+              memory_id               | user_id | tenant_id |                             fact                             | version | deleted_at
+--------------------------------------+---------+-----------+--------------------------------------------------------------+---------+------------
+ 621cf6c4-511e-4eea-b85f-801c75218aa1 | alice   | aurora    | HW3 temporary test: prefers Windows PowerShell instructions. |       2 |
+(1 row)
+
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) Invoke-RestMethod `
+    -Uri "http://localhost:8000/v1/memory/$memoryId" `
+    -Method Delete `
+    -Headers $alice
+
+deleted memory_id
+------- ---------
+   True 621cf6c4-511e-4eea-b85f-801c75218aa1
+
+
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) $sql = @"
+SELECT memory_id, user_id, fact, version, deleted_at
+FROM memories
+WHERE memory_id = '$memoryId';
+"@
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>
+(.venv) docker compose exec -T db psql `
+    -U $pgUser `
+    -d $pgDb `
+    -c $sql |
+    Tee-Object "$Evidence\memory_delete_verification.txt"
+              memory_id               | user_id |                             fact                             | version |          deleted_at
+--------------------------------------+---------+--------------------------------------------------------------+---------+-------------------------------
+ 621cf6c4-511e-4eea-b85f-801c75218aa1 | alice   | HW3 temporary test: prefers Windows PowerShell instructions. |       3 | 2026-12-18 20:09:44.508436+00
+(1 row)
+
+(base)
+PS C:\Users\akulo\Downloads\MLOps_hw3>

@@ -1,0 +1,124 @@
+﻿=== DATE ===
+2026-12-18T22:15:35.7698608+03:00
+=== GIT COMMIT ===
+a18f7ed6b2156935dad4c0f3a9b7d5784b70b4db
+=== GIT STATUS ===
+ M reports/REPORT.md
+?? data/cases_custom.normalized.jsonl
+?? reports/REPORT1.md
+?? reports/evidence/
+?? results/
+=== PYTHON ===
+Python 3.11.7
+=== DOCKER ===
+Docker version 28.5.2, build ecc6942
+Docker Compose version v2.40.3-desktop.1
+=== DOCKER CONTAINERS ===
+NAME                 IMAGE                    COMMAND                  SERVICE   CREATED       STATUS                    PORTS
+mlops_hw3-agent-1    mlops_hw3-agent          "uvicorn nimbus.api.тАж"   agent     4 hours ago   Up 39 seconds (healthy)   0.0.0.0:8000->8000/tcp, [::]:8000->8000/tcp
+mlops_hw3-db-1       pgvector/pgvector:pg16   "docker-entrypoint.sтАж"   db        8 hours ago   Up 55 seconds (healthy)   0.0.0.0:5433->5432/tcp, [::]:5433->5432/tcp
+mlops_hw3-domain-1   mlops_hw3-domain         "uvicorn nimbus.api.тАж"   domain    4 hours ago   Up 50 seconds (healthy)   0.0.0.0:8001->8001/tcp, [::]:8001->8001/tcp
+=== BASELINE CONFIG ===
+
+retrieval:
+  top_k: 3
+  lexical_weight: 0.0
+  min_score: 0.18
+=== CANDIDATE CONFIG ===
+
+retrieval:
+  top_k: 8
+  lexical_weight: 0.20
+  min_score: 0.18
+=== PROJECT CONFIG ===
+
+app:
+  name: NimbusDesk
+  version: "1.0.0"
+
+llm:
+  timeout_seconds: 45
+  max_retries: 2
+  max_output_tokens: 900
+  temperature: 0
+
+retrieval:
+  top_k: 3
+  lexical_weight: 0.0
+  min_score: 0.18
+  chunk_size: 850
+  chunk_overlap: 120
+
+memory:
+  top_k: 4
+
+agent:
+  max_steps: 6
+  max_tool_calls: 8
+  max_seconds: 60
+  max_history_messages: 10
+
+api:
+  request_timeout_seconds: 12
+=== PYTHON DEPENDENCIES ===
+annotated-types==0.8.0
+anyio==4.16.0
+certifi==2026.11.20
+charset-normalizer==3.5.3
+click==8.5.1
+cloudpickle==3.1.3
+colorama==0.4.6
+distro==1.9.0
+fastapi==0.115.6
+filelock==4.6.1
+fsspec==2026.9.0
+h11==0.16.0
+httpcore==1.0.9
+httptools==0.9.0
+httpx==0.28.1
+huggingface_hub==0.36.2
+idna==3.22
+iniconfig==2.3.1
+Jinja2==3.1.6
+jiter==0.21.0
+joblib==1.6.0
+MarkupSafe==3.0.4
+mpmath==1.3.0
+narwhals==2.31.0
+networkx==3.6.1
+-e git+https://github.com/artyomiss/MLOps_hw3.git@a18f7ed6b2156935dad4c0f3a9b7d5784b70b4db#egg=nimbusdesk_agent
+numpy==2.2.1
+openai==1.59.7
+packaging==26.4
+pgvector==0.5.1
+pillow==13.0.0
+pluggy==1.7.0
+psycopg==3.2.3
+psycopg-binary==3.2.3
+psycopg-pool==3.3.4
+pydantic==2.10.4
+pydantic_core==2.27.2
+pytest==8.3.4
+pytest-asyncio==0.25.0
+python-dotenv==1.0.1
+PyYAML==6.0.2
+regex==2026.12.10
+requests==2.34.2
+safetensors==0.8.0
+scikit-learn==1.9.1
+scipy==1.17.1
+sentence-transformers==3.3.1
+sniffio==1.3.1
+starlette==0.41.3
+sympy==1.14.0
+threadpoolctl==3.8.0
+tokenizers==0.22.2
+torch==2.16.0
+tqdm==4.70.2
+transformers==4.57.6
+typing_extensions==4.16.0
+tzdata==2026.6
+urllib3==2.8.1
+uvicorn==0.34.0
+watchfiles==1.3.0
+websockets==17.4
