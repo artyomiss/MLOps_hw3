@@ -32,11 +32,12 @@ class LLM:
 
         return self.client.chat.completions.create(**kwargs)
 
-    def stream(self, messages, max_tokens=900):
+    def stream(self, messages, max_tokens=700):
         return self.client.chat.completions.create(
             model=self.model,
             messages=messages,
             temperature=0,
             max_tokens=max_tokens,
             stream=True,
+            stream_options={"include_usage": True},
         )
